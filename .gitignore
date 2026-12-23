@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+data/
+output/
+debug/
+*.xlsx
+!tests/*.xlsx
+.pytest_cache/
